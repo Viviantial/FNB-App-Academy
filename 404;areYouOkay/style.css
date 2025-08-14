@@ -1,0 +1,99 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fdf2e8;
+  color: #3d3d3d;
+  padding: 2rem;
+  text-align: center;
+  
+}
+
+.karla-font {
+  font-family: 'Karla', sans-serif;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+}
+
+.moodButtons button {
+  background-color: #e6b8af;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.moodButtons button:hover {
+  background-color: #d99382;
+}
+
+textarea {
+  margin-top: 20px;
+  width: 100%;
+  height: 80px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  resize: none;
+}
+
+.nextButton {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #b7d7d8;
+  padding: 12px 25px;
+  color: #3d3d3d;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.nextButton:hover {
+  background-color: #a0c4c5;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons button,
+.buttons a {
+  background-color: #e6b8af;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 25px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #3d3d3d;
+  cursor: pointer;
+}
+
+.buttons button:hover,
+.buttons a:hover {
+  background-color: #d99382;
+}
+
+.moodBooster{
+   animation: bounce 1s ease infinite;
+}
